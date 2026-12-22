@@ -165,7 +165,7 @@ export default function ScreenshotsPage() {
   return (
     <>
       {/* Page Header */}
-      <section className="pt-24 pb-16 md:pt-32 md:pb-20">
+      <section className="pt-12 pb-16 md:pt-20 md:pb-20">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h1 className="font-display text-4xl md:text-6xl lg:text-7xl text-text uppercase tracking-tight leading-none">
             SEE BOOKDU IN ACTION

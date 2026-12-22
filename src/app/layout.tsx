@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Archivo_Black, Inter, JetBrains_Mono } from "next/font/google";
+import { Archivo, Archivo_Black, Inter, JetBrains_Mono, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
@@ -21,6 +21,18 @@ const jetbrainsMono = JetBrains_Mono({
   variable: "--font-jetbrains",
   subsets: ["latin"],
   weight: ["400", "500", "700"],
+});
+
+// Header, footer and homepage. The width axis gives headings their wide look.
+const archivo = Archivo({
+  variable: "--font-wide",
+  subsets: ["latin"],
+  axes: ["wdth"],
+});
+
+const jakarta = Plus_Jakarta_Sans({
+  variable: "--font-jakarta",
+  subsets: ["latin"],
 });
 
 export const metadata: Metadata = {
@@ -106,7 +118,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${archivoBlack.variable} ${inter.variable} ${jetbrainsMono.variable}`} suppressHydrationWarning>
+    <html lang="en" className={`${archivoBlack.variable} ${inter.variable} ${jetbrainsMono.variable} ${archivo.variable} ${jakarta.variable}`} suppressHydrationWarning>
       <body className="antialiased" suppressHydrationWarning>
         <script
           type="application/ld+json"

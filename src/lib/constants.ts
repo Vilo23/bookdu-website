@@ -14,15 +14,9 @@ export const FOR_MODELS_LINKS = [
   { href: "/glossary", label: "Glossary" },
 ] as const;
 
-export type NavLink =
-  | { href: string; label: string }
-  | { label: string; children: ReadonlyArray<{ href: string; label: string }> };
-
-export const NAV_LINKS: ReadonlyArray<NavLink> = [
-  { href: "/", label: "Home" },
-  { href: "/features", label: "Features" },
-  { label: "For Models", children: FOR_MODELS_LINKS },
-  { href: "/screenshots", label: "Screenshots" },
-  { href: "/about", label: "About" },
-  { href: "/blog", label: "Blog" },
-];
+export const NAV_LINKS = [
+  { href: "/#late", label: "Is my money late?" },
+  { href: "/features", label: "The app" },
+  { href: "/blog", label: "Money guides" },
+  { href: "/about", label: "Our story" },
+] as const;

@@ -64,19 +64,6 @@ body::before {
   color: var(--bg-deep);
 }
 
-/* ── Structural characters (giant background letterforms) ── */
-.structural-char {
-  font-family: var(--font-archivo), "Archivo Black", sans-serif;
-  font-size: 28vw;
-  line-height: 0.75;
-  color: var(--text);
-  position: fixed;
-  z-index: 0;
-  pointer-events: none;
-  user-select: none;
-  opacity: 0.03;
-}
-
 /* ── Data label (monospace section labels) ── */
 .data-label {
   font-family: var(--font-jetbrains), "JetBrains Mono", monospace;
@@ -86,15 +73,6 @@ body::before {
   color: var(--text-muted);
   display: block;
   margin-bottom: 1rem;
-}
-
-/* ── Section number (giant decorative numbers) ── */
-.section-num {
-  font-family: var(--font-archivo), "Archivo Black", sans-serif;
-  font-size: clamp(6rem, 15vw, 20rem);
-  line-height: 0.8;
-  color: var(--text);
-  opacity: 0.06;
 }
 
 /* ── Data card ── */
@@ -118,59 +96,6 @@ body::before {
   line-height: 1.6;
 }
 
-/* ── Image strip (grayscale → color on hover) ── */
-.strip-container {
-  position: relative;
-  width: 100%;
-  height: 45vh;
-  overflow: hidden;
-  background: var(--bg-deep);
-}
-
-.strip-img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  opacity: 0.75;
-  filter: grayscale(100%) contrast(1.2);
-  transition: filter 0.5s ease, opacity 0.5s ease;
-}
-
-.strip-container:hover .strip-img {
-  filter: grayscale(0%) contrast(1.1);
-  opacity: 1;
-}
-
-.strip-overlay-data {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  font-family: var(--font-jetbrains), "JetBrains Mono", monospace;
-  font-size: clamp(0.6rem, 0.8vw, 0.85rem);
-  color: var(--text);
-  text-transform: uppercase;
-  letter-spacing: 0.2em;
-  background: rgba(61, 64, 55, 0.7);
-  padding: 0.5rem 1rem;
-  backdrop-filter: blur(4px);
-  border: 1px solid rgba(241, 236, 228, 0.1);
-  pointer-events: none;
-}
-
-/* ── Micro data (system-style labels in hero) ── */
-.micro-data {
-  font-family: var(--font-jetbrains), "JetBrains Mono", monospace;
-  font-size: clamp(0.6rem, 0.75vw, 0.75rem);
-  text-transform: uppercase;
-  color: var(--text-muted);
-  letter-spacing: 0.05em;
-}
-
-.micro-data span {
-  color: var(--text);
-}
-
 /* ── Screen-reader only (visually hidden but accessible) ── */
 .sr-only {
   position: absolute;
@@ -189,22 +114,11 @@ body::before {
   html {
     scroll-behavior: auto;
   }
-
-  .strip-img {
-    transition: none;
-  }
 }
 
 /* ── Touch devices: restore default cursor ── */
 @media (hover: none) and (pointer: coarse) {
   body {
     cursor: default;
-  }
-}
-
-/* ── Responsive: hide structural chars on mobile ── */
-@media (max-width: 1024px) {
-  .structural-char {
-    display: none;
   }
 }

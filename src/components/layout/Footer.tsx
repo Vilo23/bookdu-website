@@ -4,18 +4,18 @@ import Link from "next/link";
 import { EXTERNAL_LINKS, FOR_MODELS_LINKS } from "@/lib/constants";
 
 const linkStyle =
-  "font-[family-name:var(--font-jetbrains)] text-xs uppercase tracking-wider text-text-muted hover:text-text transition-colors duration-200";
+  "font-[family-name:var(--font-jakarta)] text-base text-text-muted hover:text-text transition-colors duration-200";
 
 const columnHeadingStyle =
-  "font-[family-name:var(--font-jetbrains)] text-xs uppercase tracking-wider text-text mb-4 block";
+  "font-[family-name:var(--font-jakarta)] text-base font-bold text-text mb-4 block";
 
 const iconLinkStyle =
   "text-text-muted hover:text-text transition-colors duration-200";
 
 export default function Footer() {
   return (
-    <footer className="border-t border-border">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+    <footer className="bg-[#33362d]">
+      <div className="mx-auto w-[min(1200px,100%-40px)] py-12 sm:py-16">
         {/* Top: brand + link columns */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr_1fr] gap-10 lg:gap-12">
           {/* Brand */}
@@ -23,7 +23,7 @@ export default function Footer() {
             <span className="font-[family-name:var(--font-archivo)] text-text text-[clamp(2rem,4vw,4rem)] leading-none block">
               BOOKDU
             </span>
-            <span className="font-[family-name:var(--font-jetbrains)] text-text-muted text-xs uppercase tracking-wider mt-3 block">
+            <span className="font-[family-name:var(--font-jakarta)] text-text-muted text-sm mt-3 block">
               Finance tracking for freelance models
             </span>
           </div>
@@ -104,7 +104,7 @@ export default function Footer() {
 
         {/* Bottom: copyright + social */}
         <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-6 mt-12 pt-8 border-t border-border">
-          <span className="font-[family-name:var(--font-jetbrains)] text-text-muted text-xs uppercase tracking-wider">
+          <span className="font-[family-name:var(--font-jakarta)] text-text-muted text-sm">
             &copy; {new Date().getFullYear()} BOOKDU
           </span>
           <div className="flex items-center gap-5">

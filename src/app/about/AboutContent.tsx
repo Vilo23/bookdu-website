@@ -58,7 +58,7 @@ export default function AboutContent() {
   return (
     <>
       {/* ── Page Header ── */}
-      <section className="pt-24 md:pt-32 pb-16 md:pb-20 border-b border-border">
+      <section className="pt-12 md:pt-20 pb-16 md:pb-20 border-b border-border">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.span
             initial={{ opacity: 0 }}

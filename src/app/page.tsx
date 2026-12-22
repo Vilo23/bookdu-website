@@ -1,11 +1,5 @@
 import { Metadata } from "next";
-import Hero from "@/components/sections/Hero";
-import Problem from "@/components/sections/Problem";
-import ImageStrip from "@/components/sections/ImageStrip";
-import HowItWorks from "@/components/sections/HowItWorks";
-import ForModelsStrip from "@/components/sections/ForModelsStrip";
-import Features from "@/components/sections/Features";
-import CTA from "@/components/sections/CTA";
+import HomePage from "@/components/home/HomePage";
 
 export const metadata: Metadata = {
   title: "BOOKDU - Finance Tracking App for Models & Talent",
@@ -60,7 +54,7 @@ const appSchema = {
     "Expense tracking with receipt photos",
     "Multi-country tax estimation (US, UK, AU, NZ, France, Italy)",
     "CSV export with custom date ranges",
-    "100% offline and private — no accounts, no cloud",
+    "Data stored on your device, with optional encrypted cloud backup",
   ],
 };
 
@@ -73,13 +67,7 @@ export default function Home() {
           __html: JSON.stringify(appSchema).replace(/</g, "\\u003c"),
         }}
       />
-      <Hero />
-      <Problem />
-      <ImageStrip />
-      <HowItWorks />
-      <ForModelsStrip />
-      <Features />
-      <CTA />
+      <HomePage />
     </>
   );
 }
