@@ -44,7 +44,7 @@ const values = [
     label: "Value 02 // Your Data",
     title: "Your data, your rules",
     description:
-      "Everything stays on your phone unless you choose to back it up. The app locks. Nobody sees your finances but you.",
+      "Your records stay on your phone unless you choose to back them up. You can lock the app. Nobody sees your finances but you.",
   },
   {
     label: "Value 03 // Honesty",
@@ -249,14 +249,14 @@ export default function AboutContent() {
               </h2>
               <div className="space-y-5">
                 <p className="text-text-muted leading-relaxed">
-                  BOOKDU locks. Nobody can open it and see your data unless you
-                  unlock the app. Your finances are your business.
+                  Turn on the app lock and nobody can see your data unless you
+                  unlock it. Your finances are your business.
                 </p>
                 <p className="text-text-muted leading-relaxed">
-                  Everything lives on your phone by default. No cloud. No
-                  tracking. But if you want a backup — in case you lose or break
+                  Your records live on your phone by default. No account needed.
+                  But if you want a backup — in case you lose or break
                   your phone — you can sign in and we&apos;ll keep a secure
-                  copy. Your data doesn&apos;t leave your device unless you
+                  copy. Your records don&apos;t leave your device unless you
                   choose it.
                 </p>
                 <p className="text-text-muted leading-relaxed">

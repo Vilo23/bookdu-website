@@ -128,7 +128,7 @@ export default function PaymentTrackerPage() {
               <strong className="text-title">CSV export for tax.</strong> Every payment, every agency, every currency. End of financial year takes minutes.
             </li>
             <li>
-              <strong className="text-title">Works offline.</strong> Your phone signal isn&apos;t always great in the studio. Your data stays on your device — nothing leaves your phone.
+              <strong className="text-title">Works offline.</strong> Your phone signal isn&apos;t always great in the studio. Your records are saved on your phone, so you can log a job without a connection. Cloud backup is optional.
             </li>
           </ul>
         </div>
@@ -187,7 +187,7 @@ export default function PaymentTrackerPage() {
         <div className="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-2xl md:text-3xl font-bold text-title mb-4">Free on iOS. Built for working fashion models.</h2>
           <p className="text-text-muted mb-8">
-            No subscription. No bank login. Your data stays on your device.
+            No subscription. No bank login. Your data stays on your device unless you back it up.
           </p>
           <AppStoreBadge size="large" track="payment-tracker-cta" />
         </div>

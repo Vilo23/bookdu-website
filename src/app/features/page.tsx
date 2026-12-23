@@ -91,7 +91,7 @@ export default function FeaturesPage() {
             </div>
             <div>
               <h3 className="font-semibold text-title mb-2">Does BOOKDU store my data privately?</h3>
-              <p className="text-text-muted">BOOKDU is 100% offline and private. Your data stays on your device — no accounts, no cloud storage, no tracking. Nothing leaves your phone.</p>
+              <p className="text-text-muted">Yes. Your jobs, payments and contracts are stored on your phone, and you don&apos;t need an account. Cloud backup is optional and stays off until you sign in. The app sends anonymous usage stats and crash reports so we can improve it, never your name or exact amounts.</p>
             </div>
             <div>
               <h3 className="font-semibold text-title mb-2">Can BOOKDU help with taxes for freelance models?</h3>

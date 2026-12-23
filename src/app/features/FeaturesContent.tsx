@@ -200,15 +200,15 @@ export default function FeaturesContent() {
             </h3>
             <div className="max-w-3xl">
               <p className="data-card-desc mb-8">
-                BOOKDU locks so nobody can open it and look at your data.
+                Turn on the app lock so nobody can open it and look at your data.
                 Everything stays on your phone by default. If you want a secure
                 backup — so you can restore everything if you lose or break your
-                phone — just sign in. Nothing leaves your device unless you
-                choose it.
+                phone — just sign in. Your records don&apos;t leave your device
+                unless you choose it.
               </p>
               <ul className="space-y-4">
                 {[
-                  "App locks \u2014 your finances are private",
+                  "App lock \u2014 your finances stay private",
                   "Data stored on your phone by default",
                   "Optional cloud backup for peace of mind",
                   "Restore your data on a new device",

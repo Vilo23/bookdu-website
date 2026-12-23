@@ -31,7 +31,7 @@ const PICKS: Record<string, [question: string, note: string]> = {
 
 const FAQ = [
   ["Is it really free?", "Yes. There’s no premium tier and there are no ads."],
-  ["Can my agency see what I log?", "No. Your data stays on your phone, behind the app’s lock. Cloud backup is there if you want it, and it’s off until you choose it."],
+  ["Can my agency see what I log?", "No. Your records stay on your phone, and you can lock the app. Cloud backup is there if you want it, and it’s off until you choose it."],
   ["Do I need to connect my bank?", "No bank login. You log the job, and mark it paid when the money lands."],
   ["Does it work with more than one agency?", "That’s what it’s for. Every job sits under the agency that booked it, so you can see who owes you what."],
   ["Is there an Android version?", "Not right now. BOOKDU runs on iPhone, iOS 16 or later."],

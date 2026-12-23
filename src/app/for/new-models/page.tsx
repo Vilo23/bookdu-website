@@ -205,7 +205,7 @@ export default function ForNewModelsPage() {
             Free on iOS. Built for working fashion models.
           </h2>
           <p className="text-text-muted mb-8">
-            No subscription. No bank login. Your data stays on your device.
+            No subscription. No bank login. Your data stays on your device unless you back it up.
           </p>
           <AppStoreBadge size="large" track="for-new-models-cta" />
         </div>

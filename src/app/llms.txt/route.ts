@@ -23,7 +23,7 @@ export function GET() {
 
 > The only finance app built for freelance models and talent who work through agencies. Track agency payments, guard contracts, manage casting schedules, and sort multi-country tax. Free on iOS.
 
-BOOKDU is a privacy-first iOS app for working models. It runs 100% offline — no accounts, no cloud, no data collection. Built by Roman Feldman after watching his daughter chase modeling payments across three countries.
+BOOKDU is a privacy-first iOS app for working models. It works offline with no account needed. Records are stored on the phone, with optional cloud backup if the user signs in. Built by Roman Feldman after watching his daughter chase modeling payments across three countries.
 
 ## What BOOKDU does
 
@@ -39,7 +39,7 @@ BOOKDU is a privacy-first iOS app for working models. It runs 100% offline — n
 
 - Platform: iOS only (App Store: https://apps.apple.com/us/app/bookdu/id6757381396)
 - Price: Free
-- Privacy: 100% offline, no accounts required, no analytics on personal data
+- Privacy: records stored on the device by default, no account required, optional cloud backup (off until the user signs in). The app sends anonymous usage statistics and crash reports, never names or exact amounts
 - Founded: 2025 by Roman Feldman (https://bookdu.co/about/roman-feldman)
 - Audience: Freelance fashion / commercial / runway models working through one or more agencies
 

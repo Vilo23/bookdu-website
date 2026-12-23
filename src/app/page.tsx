@@ -54,7 +54,7 @@ const appSchema = {
     "Expense tracking with receipt photos",
     "Multi-country tax estimation (US, UK, AU, NZ, France, Italy)",
     "CSV export with custom date ranges",
-    "Data stored on your device, with optional encrypted cloud backup",
+    "Data stored on your device, with optional cloud backup",
   ],
 };
 

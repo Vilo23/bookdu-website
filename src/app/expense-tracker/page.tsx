@@ -165,7 +165,7 @@ export default function ExpenseTrackerPage() {
         <div className="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-2xl md:text-3xl font-bold text-title mb-4">Free on iOS. Categories built for working models.</h2>
           <p className="text-text-muted mb-8">
-            No subscription. No bank login. Your data stays on your device.
+            No subscription. No bank login. Your data stays on your device unless you back it up.
           </p>
           <AppStoreBadge size="large" track="expense-tracker-cta" />
         </div>
