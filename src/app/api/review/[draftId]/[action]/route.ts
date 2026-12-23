@@ -22,6 +22,7 @@ export const dynamic = "force-dynamic";
 type Action = "approve" | "reject" | "edit";
 
 const VALID_ACTIONS: Action[] = ["approve", "reject", "edit"];
+const MAX_NOTES = 2000; // same limit as handle-review-reply.js in the marketing repo
 
 function signToken(draftId: string, action: string, secret: string): string {
   return crypto
@@ -125,7 +126,7 @@ function checkAuth(draftId: string, action: string, token: string): Response | n
   if (!VALID_ACTIONS.includes(action as Action)) {
     return htmlResponse(400, "Bad request", "<h1>Bad request</h1><p>Unknown action.</p>");
   }
-  if (!verifyToken(draftId, action, token, secret)) {
+  if (!/^[0-9a-f]{16}$/.test(draftId) || !verifyToken(draftId, action, token, secret)) {
     return htmlResponse(
       401,
       "Link expired or invalid",
@@ -170,7 +171,7 @@ export async function GET(request: Request, context: RouteContext): Promise<Resp
       <p>The pipeline will regenerate from scratch with these notes injected as reviewer feedback.</p>
       <form method="POST" action="">
         <label>Your edit notes:</label>
-        <textarea name="body" required placeholder="e.g. tighten the intro, add a stat about voucher usage, shorten section 2"></textarea>
+        <textarea name="body" required maxlength="${MAX_NOTES}" placeholder="e.g. tighten the intro, add a stat about voucher usage, shorten section 2"></textarea>
         <p></p>
         <button type="submit">✎ Submit & regenerate</button>
       </form>`);
@@ -196,9 +197,13 @@ export async function POST(request: Request, context: RouteContext): Promise<Res
   try {
     const form = await request.formData();
     const raw = form.get("body");
-    if (typeof raw === "string") body = raw.trim();
+    if (typeof raw === "string") body = raw.replace(/\r\n/g, "\n").trim(); // browsers send line breaks as two characters
   } catch {
     body = "";
+  }
+
+  if (body.length > MAX_NOTES) {
+    return htmlResponse(400, "Notes too long", `<h1>Notes are too long</h1><p>Go back and keep them under ${MAX_NOTES} characters.</p>`);
   }
 
   if (action === "edit" && !body) {
@@ -207,15 +212,11 @@ export async function POST(request: Request, context: RouteContext): Promise<Res
 
   try {
     await dispatchToGithub({ draftId, action, body, kind: "blog", token: ghToken, repo });
-    const confirmation = action === "approve"
-      ? "Approved. Publishing to bookdu.co now — live in ~2 minutes."
-      : action === "reject"
-      ? "Rejected. The keyword has been returned to the queue."
-      : "Submitted. The pipeline is regenerating now — you'll get a fresh review email in a few minutes.";
-    return htmlResponse(200, "Done", `
-      <h1>✓ ${escapeHtml(action[0].toUpperCase() + action.slice(1))}d</h1>
-      <p>${escapeHtml(confirmation)}</p>
-      <p class="muted">You can close this tab.</p>`);
+    // Only the marketing repo knows if the link is still usable, so don't claim success here.
+    return htmlResponse(200, "Sent", `
+      <h1>✓ Sent</h1>
+      <p>Your ${escapeHtml(action)} request is being processed. You'll get an email with the result in a few minutes.</p>
+      <p class="muted">If this link was already used, you may not get an email. You can close this tab.</p>`);
   } catch (err) {
     const msg = err instanceof Error ? err.message : String(err);
     return htmlResponse(502, "Dispatch failed", `<h1>Dispatch failed</h1><p>${escapeHtml(msg)}</p>`);

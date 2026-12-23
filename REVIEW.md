@@ -22,3 +22,4 @@ Public marketing site for the BOOKDU iPhone app (bookdu.co, on Vercel). No login
 `npx tsc --noEmit`, `npm run lint`, `npm run build`, then load the homepage on desktop and phone sizes.
 
 ## Lessons
+- Files that contain code (`blog.ts`, workflows) must never get AI-written or outside text pasted in raw: use `JSON.stringify` or environment variables.
